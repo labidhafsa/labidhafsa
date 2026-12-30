@@ -51,21 +51,20 @@ A first web development project.
 
 ---
 
- # 💗 My GitHub Dashboard
+ ## 📊 GITHUB STATISTICS
 
-Welcome to my coding world! ✨
+<div align="center">
 
-<!-- STATS:START -->
-Loading statistics...
-<!-- STATS:END -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=labidhafsa&theme=tokyonight" width="100%" alt="Profile Summary">
 
-## 🌸 My Coding Activity
+<br>
 
-My programming languages:
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=labidhafsa&theme=tokyonight" width="49%" alt="GitHub Stats">
 
-<!-- LANGUAGES:START -->
-Updating languages...
-<!-- LANGUAGES:END -->       
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=labidhafsa&theme=tokyonight" width="49%" alt="Top Languages">
+
+</div>
+
 
 ---
 
