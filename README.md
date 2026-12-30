@@ -50,19 +50,82 @@ A first web development project.
 </div>
 
 ---
-## 📊 GITHUB STATISTICS
+<section style="background:#241044;color:white;padding:20px;border-radius:16px">
+  <h2>📊 GitHub Statistics</h2>
 
-<div align="center">
+  <select id="chartType">
+    <option value="language">Languages</option>
+    <option value="stars">Project Stars</option>
+  </select>
 
-### 👩‍💻 My GitHub Activity
+  <div id="chart">Loading...</div>
+</section>
 
-[📂 My Repositories](https://github.com/labidhafsa?tab=repositories)
+<script>
+let repos = [];
 
-[⭐ My Starred Projects](https://github.com/labidhafsa?tab=stars)
+function drawChart() {
+  const type = document.getElementById("chartType").value;
+  const chart = document.getElementById("chart");
+  const data = {};
 
-[👥 My Followers](https://github.com/labidhafsa?tab=followers)
+  repos.forEach(repo => {
+    const name = type === "language"
+      ? (repo.language || "Unknown")
+      : repo.name;
 
-[📈 My Activity](https://github.com/labidhafsa)
+    data[name] = (data[name] || 0) +
+      (type === "language" ? 1 : repo.stargazers_count);
+  });
+
+  chart.replaceChildren();
+
+  const max = Math.max(1, ...Object.values(data));
+
+  Object.entries(data)
+    .sort((a, b) => b[1] - a[1])
+    .forEach(([name, value]) => {
+      const label = document.createElement("p");
+      label.textContent = `${name} — ${value}`;
+
+      const bar = document.createElement("div");
+      bar.style.cssText = `
+        height:14px;
+        border-radius:8px;
+        background:#A970FF;
+        width:${value / max * 100}%;
+      `;
+
+      chart.append(label, bar);
+    });
+}
+
+document.getElementById("chartType").onchange = drawChart;
+
+async function loadStats() {
+  try {
+    for (let page = 1; ; page++) {
+      const response = await fetch(
+        `https://api.github.com/users/labidhafsa/repos?per_page=100&page=${page}`
+      );
+
+      if (!response.ok) throw new Error();
+      const batch = await response.json();
+      repos.push(...batch);
+      if (batch.length < 100) break;
+    }
+
+    drawChart();
+    if (!repos.length)
+      document.getElementById("chart").textContent = "No public repositories yet.";
+  } catch {
+    document.getElementById("chart").textContent =
+      "GitHub data unavailable. Try again later.";
+  }
+}
+
+loadStats();
+</script>
 
 ---
 
