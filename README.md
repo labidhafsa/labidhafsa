@@ -51,7 +51,7 @@ A first web development project.
 
 ---
 
- ## 📊 GITHUB STATISTICS
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
@@ -62,6 +62,13 @@ A first web development project.
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=labidhafsa&theme=tokyonight" width="49%" alt="GitHub Stats">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=labidhafsa&theme=tokyonight" width="49%" alt="Top Languages">
+
+</div>
+
+---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:241044,50:6A35B5,100:17102E&height=120&section=footer" width="100%" alt="Footer">
 
 </div>
 
