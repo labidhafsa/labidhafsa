@@ -50,18 +50,23 @@ A first web development project.
 </div>
 
 ---
-
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=labidhafsa&theme=tokyonight" width="100%" alt="Profile Summary">
+### 👩‍💻 My GitHub Activity
 
-<br>
+[📂 My Repositories](https://github.com/labidhafsa?tab=repositories)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=labidhafsa&theme=tokyonight" width="49%" alt="GitHub Stats">
+[⭐ My Starred Projects](https://github.com/labidhafsa?tab=stars)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=labidhafsa&theme=tokyonight" width="49%" alt="Top Languages">
+[👥 My Followers](https://github.com/labidhafsa?tab=followers)
+
+[📈 My Activity](https://github.com/labidhafsa)
+
+---
+
+### 💜 Thanks for visiting my profile!
 
 </div>
 
